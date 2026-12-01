@@ -1,0 +1,21 @@
+Partie 5 : 
+
+1) git switch -c <nom de la branche>
+
+2) répertoire de travail -> index -> dépot / commits
+
+3) '<' HEAD (début, version de la branche actuelle), '=' (séparateur) et '>' nom-de-la-branche (fin, version de la branche fusionnée)
+
+4) ça annule la fusion en cours et revert le dépot dans son état avant le git merge
+
+5) git restore
+
+6) git mv
+
+7) c'est un fichier qui dit a git de ne pas le push par example des fichiers temporaires ou des mdp
+
+8) git diff
+
+9) pour avoir une meilleure lisibilitée et pour se retrouver plus facilement dans le code et + facile de revert a un ancien état
+
+10) git push -u origin main
